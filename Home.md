@@ -7,12 +7,15 @@ Electron transmission can be calculated using total elastic scattering cross-sec
 The following relation helps us avoid having to gather inelastic scattering cross-section ($\sigma_{inel}$) data, which occur at small scattering angles.
 
 $\sigma_{tot}=\sigma_{inel} + \sigma_{el}$
+
 $\sigma_{inel}=\frac{18 \sigma_{el}}{Z}$
+
 $\sigma_{tot}= \frac{18 \sigma_{el}}{Z} + \sigma_{el}$
 
 We then calculate the total mean free path (total MFP /$\Lambda_{tot}$), which requires the number densities of each element in the compound of interest.
 
 $\Lambda_{tot}=\frac{1}{\sum N_{j} \sigma_{tot,j}}$
+
 $N=\frac{N_{A}\rho}{M}$
 
 Where $N$ is the number density, and $j$ are the elements in the compound. $N_{A}$ is Avogadro's number, $\rho$ is the density, and $M$ is the moleuclar weight.
