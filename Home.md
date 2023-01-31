@@ -14,12 +14,15 @@ We then calculate the total mean free path (total MFP /$\Lambda_{tot}$), which r
 
 $\Lambda_{tot}=\frac{1}{\sum N_{j} \sigma_{tot,j}}$
 $N=\frac{N_{A}\rho}{M}$
+
 Where $N$ is the number density, and $j$ are the elements in the compound. $N_{A}$ is Avogadro's number, $\rho$ is the density, and $M$ is the moleuclar weight.
 
 To calculate the total MFP is a compound, it is more convenient to write the problem the following way, where $\sigma_{tot}$ should be weighted by the molecular contribution (here X,Y):
+
 $\Lambda_{tot}=\frac{1}{\sum N_{compound}(X\sigma_{tot,element 1} + Y\sigma_{tot,element 2} + ...)}$
 
 For example for Si3N4:
+
 $\Lambda_{tot}=\frac{1}{N_{Si3N4}(3\sigma_{tot,Si} + 4\sigma_{tot,N})}=\frac{1}{\frac{N_{A}\rho_{Si3N4}}{M_{Si3N4}}(3\sigma_{tot,Si} + 4\sigma_{tot,N})}$
 
 It is convenient to use this formation such that there is no confusion in which densities ($\rho$) and molecular weights ($M$) are appropriate.
