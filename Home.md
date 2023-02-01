@@ -30,7 +30,7 @@ $\Lambda_{tot}=\frac{1}{N_{Si3N4}(3\sigma_{tot,Si} + 4\sigma_{tot,N})}=\frac{1}{
 
 It is convenient to use this formation such that there is no confusion in which densities ($\rho$) and molecular weights ($M$) are appropriate.
 
-To convert the total MFP to % transmission ($T$), the thickness ($t$) must be known.
+To convert the total MFP to % transmission (T), the thickness (t) must be known.
 
 $T=e^{-t/\Lambda_{tot}}$
 
